@@ -8,6 +8,7 @@ import Accordian from "./components/Accordian";
 import Comments from "./components/comments/Comments";
 import ImageSlider from "./components/image-slider/indext";
 import Pagination from "./components/pagination";
+import LiveChat from "./components/LiveChat";
 
 function App() {
    return (
@@ -22,6 +23,7 @@ function App() {
                      <Route path="/comments" element={<Comments />}></Route>
                      <Route path="/image-slider" element={<ImageSlider />}></Route>
                      <Route path="/pagination" element={<Pagination />}></Route>
+                     <Route path="/live-chat" element={<LiveChat />}></Route>
                   </Route>
                </Routes>
             </BrowserRouter>

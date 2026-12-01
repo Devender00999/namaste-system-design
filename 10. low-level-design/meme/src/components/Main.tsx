@@ -14,6 +14,7 @@ const Main = () => {
             <Link to="/comments">Comments</Link>
             <Link to="/image-slider">Image Slider</Link>
             <Link to="/pagination">Pagination</Link>
+            <Link to="/live-chat">Live Chat</Link>
             <select value={language} onChange={(e) => setLanguage(e.target.value as Language)}>
                <option value="en">English</option>
                <option value="hi">Hindi</option>
