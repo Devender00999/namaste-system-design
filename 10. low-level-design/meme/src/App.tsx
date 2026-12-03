@@ -9,6 +9,7 @@ import Comments from "./components/comments/Comments";
 import ImageSlider from "./components/image-slider/indext";
 import Pagination from "./components/pagination";
 import LiveChat from "./components/LiveChat";
+import SearchUI from "./components/SearchUI";
 
 function App() {
    return (
@@ -24,6 +25,7 @@ function App() {
                      <Route path="/image-slider" element={<ImageSlider />}></Route>
                      <Route path="/pagination" element={<Pagination />}></Route>
                      <Route path="/live-chat" element={<LiveChat />}></Route>
+                     <Route path="/search" element={<SearchUI />}></Route>
                   </Route>
                </Routes>
             </BrowserRouter>
