@@ -34,7 +34,8 @@ const SearchUI = () => {
    }, [query]);
 
    return (
-      <div>
+      <div className="w-full h-full flex justify-center items-center flex-col gap-10">
+         <p className="text-8xl">Google</p>
          <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
